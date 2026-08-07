@@ -1,0 +1,13 @@
+.expense-chart {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.expense-chart h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
