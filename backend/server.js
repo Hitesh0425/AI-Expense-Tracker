@@ -7,6 +7,7 @@ require("dotenv").config();
 
 const app = express();
 const PORT = process.env.PORT || 5000;
+
 const DATA_DIR = path.join(__dirname, "data");
 const DATA_FILE = path.join(DATA_DIR, "store.json");
 const sessions = new Map();
@@ -282,4 +283,15 @@ app.post("/api/insights", requireAuth, async (req, res) => {
 
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
+});
+const server = app.listen(PORT, () => {
+    console.log("================================");
+    console.log("BACKEND STARTED SUCCESSFULLY");
+    console.log("PORT:", PORT);
+    console.log("URL: http://localhost:" + PORT);
+    console.log("================================");
+});
+
+server.on("error", (err) => {
+    console.error("SERVER ERROR:", err);
 });
